@@ -354,10 +354,33 @@ window.RESUME = {
       name: "Smart Government App",
       role: { en: "Flutter mobile developer · in development", th: "นักพัฒนา Flutter ฝั่งมือถือ · กำลังพัฒนา" },
       description: {
-        en: "Municipal services app — citizen complaints, local tourism, announcements, and IoT services for smart poles. Built UI and app flows, REST API integration, state management, and authentication / authorization per requirements.",
-        th: "แอปบริการเทศบาล ทั้งรับเรื่องร้องเรียน ข้อมูลท่องเที่ยวท้องถิ่น ประกาศจากเทศบาล และงาน IoT สำหรับเสาอัจฉริยะ ทำทั้ง UI และ flow ของแอป การเชื่อมต่อ REST API การจัดการ state และระบบยืนยันตัวตน/สิทธิ์ตาม requirement",
+        /* หลักฐาน: repo bpluem/smartgovernments — 123 commit ของ pluem มิ.ย.–ก.ย. 2566 (ตรวจ 2026-12-02) */
+        en: "Municipal services app — citizen complaints, local tourism, announcements, and IoT services for smart poles. Built UI and app flows, REST API integration, state management, and authentication / authorization per requirements. Main contributions: tourism search with hotel filters (rating, room type, price) and map search, smart-pole and device management, LED-display ad and news management for staff and operators, street-lighting and weather dashboards, and reviews and notifications.",
+        th: "แอปบริการเทศบาล ทั้งรับเรื่องร้องเรียน ข้อมูลท่องเที่ยวท้องถิ่น ประกาศจากเทศบาล และงาน IoT สำหรับเสาอัจฉริยะ ทำทั้ง UI และ flow ของแอป การเชื่อมต่อ REST API การจัดการ state และระบบยืนยันตัวตน/สิทธิ์ตาม requirement งานหลักที่ทำคือ ค้นหาที่ท่องเที่ยวและโรงแรมพร้อมตัวกรอง (คะแนน ประเภทห้อง ราคา) และค้นหาบนแผนที่ จัดการเสาอัจฉริยะและอุปกรณ์ จัดการโฆษณาและข่าวบนจอ LED สำหรับเจ้าหน้าที่และผู้ดูแล แดชบอร์ดไฟส่องสว่างและสภาพอากาศ รีวิว และการแจ้งเตือน",
       },
-      tags: ["Flutter", "GetX", "Dio"],
+      tags: ["Flutter", "GetX", "Google Maps", "REST API"],
+    },
+    {
+      /* หลักฐาน: repo bpluem/booking-shop-mobile — 44 commit ม.ค.–เม.ย. 2568 · git blame ปัจจุบันใน lib/ เป็นของ pluem ราว 70% (ตรวจ 2026-12-02)
+         ยังไม่รู้สถานะ (เสร็จ/ขึ้นสโตร์หรือยัง) — ห้ามเขียนว่าเสร็จ */
+      name: "Booking Shop App",
+      role: { en: "Main Flutter developer · 2025", th: "นักพัฒนา Flutter หลัก · 2568" },
+      description: {
+        en: "Shop-owner app for a service-booking platform: a multi-step shop setup flow, service and staff management, opening-time and gallery management, appointments with a timeline view, customers, and a shop wallet with transaction history.",
+        th: "แอปฝั่งเจ้าของร้านของแพลตฟอร์มจองบริการ มี flow ตั้งค่าร้านหลายขั้นตอน จัดการบริการและพนักงาน จัดการเวลาเปิดร้านและแกลเลอรี นัดหมายพร้อมมุมมองไทม์ไลน์ ข้อมูลลูกค้า และกระเป๋าเงินของร้านพร้อมประวัติธุรกรรม",
+      },
+      tags: ["Flutter", "GetX", "Dio", "Google Maps"],
+    },
+    {
+      /* หลักฐาน: repo bpluem/qctanas (fork ของ QC-Tarnas-Mobile) — 71 commit ต.ค.–พ.ย. 2566 (ตรวจ 2026-12-02)
+         ตัวตั้งค่า push (OneSignal) คนอื่นทำ — pluem ทำหน้าแจ้งเตือน/badge/กดแล้วไปหน้าที่เกี่ยวข้อง */
+      name: "QC Tarnas — Construction QC App",
+      role: { en: "Flutter mobile developer · 2023", th: "นักพัฒนา Flutter ฝั่งมือถือ · 2566" },
+      description: {
+        en: "Construction quality-control app for site operators and QC staff: operator report timeline, defect reporting with validation, QC site checklists with an in-app PDF viewer, photo review, and a notification screen with badges and navigation to the related item.",
+        th: "แอปควบคุมคุณภาพงานก่อสร้างสำหรับผู้ปฏิบัติงานหน้างานและทีม QC มีไทม์ไลน์รายงานของผู้ปฏิบัติงาน การรายงาน defect พร้อมตรวจความถูกต้อง checklist ตรวจหน้างานพร้อมดู PDF ในแอป ดูรูปภาพ และหน้าแจ้งเตือนที่มี badge และกดแล้วไปยังรายการที่เกี่ยวข้อง",
+      },
+      tags: ["Flutter", "GetX", "Syncfusion PDF Viewer"],
     },
     {
       name: "LUXQ App",
