@@ -101,7 +101,8 @@ window.RESUME = {
         "Go (chi, pgx, sqlc)", "PostgreSQL", "MySQL",
         "TypeScript", "React", "HTML / CSS", "Tailwind",
         "Widgetbook", "Docker", "Keycloak", "Insomnia / Postman",
-        "GitHub Actions", "Database migrations",
+        "GitHub Actions", "TestFlight", "WebSocket",
+        "Payment integration (PromptPay QR)", "Database migrations",
         "API contract design", "Swagger / OpenAPI",
       ],
     },
@@ -138,8 +139,13 @@ window.RESUME = {
         },
         {
           key: true,
-          en: "Shipped Boonplook, an agricultural e-commerce app, to the App Store and Google Play.",
-          th: "ส่งแอปอีคอมเมิร์ซการเกษตร Boonplook ขึ้น App Store และ Google Play",
+          en: "Shipped Boonplook, an agricultural e-commerce app with PromptPay QR payments, to the App Store and Google Play.",
+          th: "ส่งแอปอีคอมเมิร์ซการเกษตร Boonplook ที่รับชำระเงินผ่าน QR พร้อมเพย์ ขึ้น App Store และ Google Play",
+        },
+        {
+          /* เคย deploy แค่ TestFlight — ยังไม่เคยอัปขึ้น production เอง (user ยืนยัน 2026-12-02) ห้ามเขียนว่า publish เอง */
+          en: "Distribute iOS test builds to testers through TestFlight.",
+          th: "แจกจ่ายแอป iOS เวอร์ชันทดสอบให้ผู้ทดสอบผ่าน TestFlight",
         },
         {
           en: "Build and maintain reusable UI components and a shared design system used across the app.",
@@ -329,11 +335,14 @@ window.RESUME = {
       name: "Boonplook — Agricultural E-Commerce",
       /* วันปล่อยครั้งแรกจาก App Store = 24 ม.ค. 2025 (เช็ค 2026-09-25) */
       role: { en: "Flutter mobile developer · completed, on App Store & Google Play (2025)", th: "นักพัฒนา Flutter ฝั่งมือถือ · เสร็จแล้ว ขึ้น App Store และ Google Play (2568)" },
+      /* ส่วน payment ตรวจจาก git ของ repo bpluem/kaset (2026-12-02): bpluem/pluem เป็นผู้เขียนหลักของ
+         build_qr_payment.dart (25/35 commit), seller-payment-list + seller/point (15/17) · commit "feat websocket qrcode" 2025-02-13
+         ⚠️ ไม่มีโค้ด webhook ในแอป (ฝั่งรับ webhook อยู่ backend) — ห้ามเขียนว่าทำ webhook เอง */
       description: {
-        en: "Completed mobile e-commerce app for farmers, released on both the App Store and Google Play: UI, REST API integration, authentication and token management, and state management.",
-        th: "แอปอีคอมเมิร์ซบนมือถือสำหรับเกษตรกร ทำเสร็จและขึ้นทั้ง App Store และ Google Play แล้ว ทำทั้ง UI การเชื่อมต่อ REST API ระบบยืนยันตัวตนและจัดการ token และการจัดการ state",
+        en: "Completed mobile e-commerce app for farmers, released on both the App Store and Google Play: UI, REST API integration, authentication and token management, state management, and the payment flow — payment-method selection (PromptPay QR, credit card, mobile banking), Thai QR checkout with real-time payment confirmation over WebSocket, and seller point top-up via PromptPay QR.",
+        th: "แอปอีคอมเมิร์ซบนมือถือสำหรับเกษตรกร ทำเสร็จและขึ้นทั้ง App Store และ Google Play แล้ว ทำทั้ง UI การเชื่อมต่อ REST API ระบบยืนยันตัวตนและจัดการ token การจัดการ state และ flow การชำระเงิน ได้แก่ หน้าเลือกช่องทางจ่าย (QR พร้อมเพย์ บัตรเครดิต mobile banking) หน้าจ่ายด้วย Thai QR ที่รับผลการชำระเงินแบบเรียลไทม์ผ่าน WebSocket และการเติมแต้มของผู้ขายผ่าน QR พร้อมเพย์",
       },
-      tags: ["Flutter", "GetX", "Dio"],
+      tags: ["Flutter", "GetX", "Dio", "WebSocket", "PromptPay QR"],
     },
     {
       name: "Smart Government App",
