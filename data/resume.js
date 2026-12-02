@@ -99,7 +99,7 @@ window.RESUME = {
       note:  { en: "shipped real work with", th: "เคยส่งงานจริงมาแล้ว" },
       items: [
         "Go (chi, pgx, sqlc)", "PostgreSQL", "MySQL",
-        "TypeScript", "React", "HTML / CSS", "Tailwind",
+        "JavaScript", "TypeScript", "React", "Ant Design", "HTML / CSS", "Tailwind",
         "Widgetbook", "Docker", "Keycloak", "Insomnia / Postman",
         "GitHub Actions", "TestFlight", "WebSocket",
         "Payment integration (PromptPay QR)", "Database migrations",
@@ -146,6 +146,12 @@ window.RESUME = {
           /* เคย deploy แค่ TestFlight — ยังไม่เคยอัปขึ้น production เอง (user ยืนยัน 2026-12-02) ห้ามเขียนว่า publish เอง */
           en: "Distribute iOS test builds to testers through TestFlight.",
           th: "แจกจ่ายแอป iOS เวอร์ชันทดสอบให้ผู้ทดสอบผ่าน TestFlight",
+        },
+        {
+          /* หลักฐาน: repo bpluem/tarnasone — 184 commit ของ pluem (ธ.ค. 2566 – พ.ย. 2567) ส่วนใหญ่อยู่ src/pages/pa (ตรวจ 2026-12-02) */
+          key: true,
+          en: "Built the React (JavaScript) front end of an in-house performance-appraisal system: KPI and soft-skill assessments, self/manager/cross-rater scoring, and quarterly and yearly score dashboards.",
+          th: "พัฒนาหน้าเว็บ React (JavaScript) ของระบบประเมินผลงานพนักงาน ทั้งแบบประเมิน KPI และ soft skill การให้คะแนนตนเอง/หัวหน้า/ผู้ประเมินข้ามสาย และแดชบอร์ดคะแนนรายไตรมาสและรายปี",
         },
         {
           en: "Build and maintain reusable UI components and a shared design system used across the app.",
@@ -366,10 +372,10 @@ window.RESUME = {
       name: "Tarnas One — Portfolio · Appraisal · Booking",
       role: { en: "Front-end web developer · completed, in use", th: "นักพัฒนาเว็บฝั่ง front-end · เสร็จแล้ว ใช้งานจริงอยู่" },
       description: {
-        en: "Completed web platform in active use at Tarnas One, with three core modules — portfolio management, employee appraisal, and booking (real-time availability, booking confirmation, and a management dashboard) — plus other internal company systems. Built UI and user flows and integrated REST APIs with the backend team.",
-        th: "แพลตฟอร์มเว็บที่ทำเสร็จแล้ว และบริษัท Tarnas One ใช้งานจริงอยู่ในปัจจุบัน มี 3 ระบบหลัก คือ จัดการผลงาน (portfolio) ประเมินพนักงาน และระบบจอง (เช็คคิวว่างและยืนยันการจองแบบเรียลไทม์ พร้อมแดชบอร์ดจัดการ) รวมถึงระบบภายในอื่นๆ ทำ UI และ user flow และเชื่อมต่อ REST API ร่วมกับทีม backend",
+        en: "Completed web platform in active use at Tarnas One, with three core modules — portfolio management, employee appraisal, and booking (real-time availability, booking confirmation, and a management dashboard) — plus other internal company systems. Built UI and user flows and integrated REST APIs with the backend team. Main contributions: the appraisal module (KPI and soft-skill assessments, self/manager/cross-rater scoring, score templates, and quarterly/yearly dashboards), car and meeting-room booking pages, an online-user indicator, and the shared sidebar, routing, and auth layout.",
+        th: "แพลตฟอร์มเว็บที่ทำเสร็จแล้ว และบริษัท Tarnas One ใช้งานจริงอยู่ในปัจจุบัน มี 3 ระบบหลัก คือ จัดการผลงาน (portfolio) ประเมินพนักงาน และระบบจอง (เช็คคิวว่างและยืนยันการจองแบบเรียลไทม์ พร้อมแดชบอร์ดจัดการ) รวมถึงระบบภายในอื่นๆ ทำ UI และ user flow และเชื่อมต่อ REST API ร่วมกับทีม backend งานหลักที่ทำคือ โมดูลประเมินผล (แบบประเมิน KPI และ soft skill การให้คะแนนตนเอง/หัวหน้า/ผู้ประเมินข้ามสาย template คะแนน และแดชบอร์ดรายไตรมาส/รายปี) หน้าจองรถและห้องประชุม ตัวแสดงผู้ใช้ที่ออนไลน์ และโครง sidebar, routing, auth ที่ใช้ร่วมกัน",
       },
-      tags: ["React", "Node.js", "REST API"],
+      tags: ["React", "JavaScript", "Vite", "Ant Design", "Node.js", "REST API"],
     },
   ],
 
