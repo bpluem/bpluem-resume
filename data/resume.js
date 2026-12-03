@@ -398,7 +398,7 @@ window.RESUME = {
         en: "Completed web platform in active use at Tarnas One, with three core modules — portfolio management, employee appraisal, and booking (real-time availability, booking confirmation, and a management dashboard) — plus other internal company systems. Built UI and user flows and integrated REST APIs with the backend team. Main contributions: the appraisal module (KPI and soft-skill assessments, self/manager/cross-rater scoring, score templates, and quarterly/yearly dashboards), car and meeting-room booking pages, an online-user indicator, and the shared sidebar, routing, and auth layout.",
         th: "แพลตฟอร์มเว็บที่ทำเสร็จแล้ว และบริษัท Tarnas One ใช้งานจริงอยู่ในปัจจุบัน มี 3 ระบบหลัก คือ จัดการผลงาน (portfolio) ประเมินพนักงาน และระบบจอง (เช็คคิวว่างและยืนยันการจองแบบเรียลไทม์ พร้อมแดชบอร์ดจัดการ) รวมถึงระบบภายในอื่นๆ ทำ UI และ user flow และเชื่อมต่อ REST API ร่วมกับทีม backend งานหลักที่ทำคือ โมดูลประเมินผล (แบบประเมิน KPI และ soft skill การให้คะแนนตนเอง/หัวหน้า/ผู้ประเมินข้ามสาย template คะแนน และแดชบอร์ดรายไตรมาส/รายปี) หน้าจองรถและห้องประชุม ตัวแสดงผู้ใช้ที่ออนไลน์ และโครง sidebar, routing, auth ที่ใช้ร่วมกัน",
       },
-      tags: ["React", "JavaScript", "Vite", "Ant Design", "Node.js", "REST API"],
+      tags: ["React", "JavaScript", "Vite", "Ant Design", "REST API"],
     },
   ],
 
